@@ -1,0 +1,1 @@
+OSM is a server run by Cleardragonf. You can find more information about this server at https://OSMminecrafting.000webhostingapp.com
